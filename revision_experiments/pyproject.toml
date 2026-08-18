@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pmlr-meta-bounds"
+version = "0.1.0"
+description = "Reviewer-aligned meta-generalization experiment utilities"
+requires-python = ">=3.8,<3.13"
+dependencies = [
+  "numpy>=1.23,<2",
+  "torch==2.4.1",
+  "matplotlib>=3.5,<3.10",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
